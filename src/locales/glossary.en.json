@@ -1,0 +1,62 @@
+{
+  "gstin": {
+    "title": "GSTIN",
+    "text": "GST Identification Number — a 15-character registration number issued to businesses registered under GST. Optional for a small customer, but usually required for other registered businesses (B2B)."
+  },
+  "hsn_code": {
+    "title": "HSN Code",
+    "text": "Harmonized System of Nomenclature — a standard numeric code used to classify goods for GST. Each product's GST rate is usually tied to its HSN code."
+  },
+  "cgst_sgst": {
+    "title": "CGST + SGST",
+    "text": "Applied when the customer is in the SAME state as your business. The GST amount is split equally between Central GST (CGST) and State GST (SGST) — e.g. an 18% item becomes 9% CGST + 9% SGST."
+  },
+  "igst": {
+    "title": "IGST",
+    "text": "Integrated GST — applied instead of CGST+SGST when the customer is in a DIFFERENT state than your business. The full GST rate is charged as one IGST line."
+  },
+  "gst_rate": {
+    "title": "GST Rate",
+    "text": "The tax percentage for this product as per GST rules — common slabs are 0%, 5%, 12%, 18%, 28%."
+  },
+  "invoice_series": {
+    "title": "Invoice Number Series",
+    "text": "GST invoices and Non-GST invoices are numbered in two separate sequences (e.g. GST-0001 vs INV-0001) so each series stays continuous for audit purposes."
+  },
+  "payment_mode_credit": {
+    "title": "Credit (Payment Mode)",
+    "text": "The customer will pay later, not at the time of sale. A due date is suggested automatically so you can track and remind them before it's overdue."
+  },
+  "sync_status": {
+    "title": "Cloud Backup",
+    "text": "Shows whether your latest sales/stock data has been backed up to the cloud. If offline, data is saved locally and backs up automatically once you're back online."
+  },
+  "opening_balance": {
+    "title": "Opening Balance",
+    "text": "Any amount this customer already owed you before you started using this app — added to their outstanding balance."
+  },
+  "min_stock_level": {
+    "title": "Min Stock Level",
+    "text": "The stock quantity below which this product shows up as a Low Stock Alert on your Dashboard — set it to your usual reorder point."
+  },
+  "round_off": {
+    "title": "Round Off",
+    "text": "Indian invoicing practice rounds the final total to the nearest whole rupee. This line shows the small adjustment (e.g. -₹0.40) that was added or subtracted to round it."
+  },
+  "home_state": {
+    "title": "Home State",
+    "text": "Your business's registered state. Used to decide whether a sale gets CGST+SGST (same state as customer) or IGST (different state)."
+  },
+  "upi_id": {
+    "title": "UPI ID",
+    "text": "Your UPI payment address (e.g. yourshop@upi). If set, a scannable 'Pay Now' QR code is printed on every invoice."
+  },
+  "invoice_edit_locked": {
+    "title": "Invoice Editing Lock",
+    "text": "When ON (recommended), a saved invoice can never be silently edited — only Cancelled/Voided with a reason, which keeps your records trustworthy. Admin can turn this OFF to allow full editing, but every change is still logged."
+  },
+  "credit_limit": {
+    "title": "Credit Limit",
+    "text": "The maximum outstanding balance you're comfortable letting this customer carry on Credit-mode invoices. Leave blank for no limit. If a new credit sale would push them over it, you'll see a warning before saving — it's just a heads-up, not a hard block."
+  }
+}
